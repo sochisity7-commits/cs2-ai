@@ -1,0 +1,12 @@
+{
+  "sensitivity": 3.01,
+  "m_yaw": 0.022,
+  "m_pitch": 0.022,
+  "horizontal_fov_degrees": 106.0,
+  "aim_gain": 0.30,
+  "max_step_counts": 18,
+  "max_fov_pixels": 250,
+  "confidence": 0.25,
+  "target_mode": "head_priority",
+  "target_side": "all"
+}

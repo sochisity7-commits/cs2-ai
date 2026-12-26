@@ -1,0 +1,8 @@
+Model card:
+https://huggingface.co/fvossel/csgo-player-detection
+Model weights:
+https://huggingface.co/fvossel/csgo-player-detection/resolve/main/yolo26n_csgo_20260727-231745.pt
+PyTorch Windows CUDA wheel index:
+https://download.pytorch.org/whl/cu132
+Official PyTorch install guide:
+https://pytorch.org/get-started/locally/
